@@ -18,6 +18,10 @@ The users have a username, a password to be authenticated, and some other inform
 
 A user can filter results by its properties e.g., the movie category, the director, only 5 star reviews, etc. He can also create a new review, edit his own existing reviews or delete them. There also exists a role management service (handled by the third component) which gives special rights to certain users e.g., administrator. For instance, an administrator can delete user reviews if it is inappropriate. He can also add, update and delete movies.
 
+![Movie Review API: Class Diagramm](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/ClassDiagram.png)
+
+*Figure 1: Movie Review API: Class Diagramm*
+
 
 
 ## API Uses
@@ -29,9 +33,6 @@ Our API provides various statistics about the popularity of movies in the form o
 
 These two examples give an idea of how our API could be used by a client. Of course, this is only a very limited list, because there are so many other scenarios where it could be useful as well. However, it is sufficient to show how useful it can be.
 
-![Movie Review API: Class Diagramm](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/ClassDiagram.png)
-
-*Figure 1: Movie Review API: Class Diagramm*
 
 
 ## Related Work
