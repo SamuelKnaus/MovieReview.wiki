@@ -1,4 +1,4 @@
-# RESTful API description
+# Movie Review API Description
 ## Overview
 
 The Movie Review API works as the key point for the movie review application. It contains a list of movies. Each movie has reviews that were written by users. The users are empowered to write reviews for any movie they like as long as it is listed in the system. In addition to that, users can request a movie to be added to the list if they cannot find it. They can also edit their own reviews in case there is a mistake or delete the ones they don't like. All these operations are carried out by the API.
@@ -11,12 +11,16 @@ Now we will briefly describe the big picture. The API can be embedded into many 
 
 
 
-## Main concepts and relations
-test
+## Main Concepts and Relations
+The Movie Review API allows its users to create reviews for movies. The website contains a non empty list of users (at least 1 admin). 0 or more movies, and 0 or more reviews posted by the users under a certain movie.
+
+The users have a username, a password to be authenticated, and some other information about their identities such as an email address. The movies have a title, a category (e.g., horror, comedy, action, etc.), a release date, a director, and length. One review is associated with one specific movie. Each review contains information about the author, the comment in textual form, the rating from 1 to 5, and the date it was posted on the platform.
+
+A user can filter results by its properties e.g., the movie category, the director, only 5 star reviews, etc. He can also create a new review, edit his own existing reviews or delete them. There also exists a role management service (handled by the third component) which gives special rights to certain users e.g., administrator. For instance, an administrator can delete user reviews if it is inappropriate. He can also add, update and delete movies.
 
 
 
-## API uses
+## API Uses
 Our API provides various statistics about the popularity of movies in the form of hard facts (a numerical scale) as well as some textual feedback. Accordingly, it can be used by any client that is able to process that kind of information. The following section gives two examples how such clients could look like:
 
 **Example 1**: Cinemas/Movie theaters could use the information given by our API to select what movies to show as they often select very popular older movies to show again. So what their client would do is to request a list of movies sorted by the given rating and then choose a certain number of the top ranked films, e.g. the top 10. It could also apply some other criteria, such as the genre, the release date or its director. This selection - returned by our API - is then displayed and the user gets to make his final choice. Of course, it could also be useful to remember these choices to avoid selecting the same movie multiple times.  However, this is a client-only functionality. Our API does not provide the functionality to exclude movies from the returned list, but only the option to restrict the number of returned films. A similar client could be used in multiple other scenarios, such as for private movie nights - basically in any scenario where one has to come up with a movie to watch.
@@ -25,16 +29,19 @@ Our API provides various statistics about the popularity of movies in the form o
 
 These two examples give an idea of how our API could be used by a client. Of course, this is only a very limited list, because there are so many other scenarios where it could be useful as well. However, it is sufficient to show how useful it can be.
 
+![Movie Review API: Class Diagramm](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/ClassDiagram.png)
+
+*Figure 1: Movie Review API: Class Diagramm*
 
 
-## Related work
+## Related Work
 We are providing the functionalities of adding/removing/editing reviews along with adding/deleting movies to users. The users can make their accounts and can also be deleted, which is moderated by admins. Our API is a simple review and commenting on different genres of movies, there are various other APIs that give much more functionalities apart from these.
 
 **Example 1**: Rotten Tomatoes is a website containing information about movies: information, news, reviews and ratings, pictures, etc. The Rotten Tomatoes API provides access to Rotten Tomatoes' ratings and reviews, allowing approved companies and individuals to enrich their applications and widgets with Rotten Tomatoes data. By implementing the Rotten Tomatoes API, users can access critic score and audience scores for movies and TV shows as well as critic reviews. The supported request formats are JSON, URI Query String/CRUD, XML and response formats are JSON & XML. It implements the REST principles. In order to access the API, developers have to obtain an API key from Rotten Tomatoes. Recently, they have made the API token proprietary and requires you to pay a fee yearly to access all the critics review data.
 
 ![Rotten Tomatoes webpage](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/RottenTomatoes.png) 
 
-*Figure 1: Rotten Tomatoes Critic reviews of the Movie ‘See for Me’. (Client: Firefox Browser)*
+*Figure 2: Rotten Tomatoes Critic reviews of the Movie ‘See for Me’. (Client: Firefox Browser)*
 
 **Example 2**: The New York Times Movie Review API gives users access to movie reviews by the New York Times critics. The API gives access to over 22,000 New York Times movie reviews from today back to 1924. Using the Movie Reviews API you can query reviews and get data such as byline, critics pick, date updated, mpaa rating, title, headline, opening date, article link, and multimedia.
 
@@ -47,13 +54,13 @@ Examples to access using the API:
 
 ![NY Times example movie review](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/NYTimesMovieReview.png) 
 
-*Figure 2: Review of ‘The Ice Age Adventures of Buck Wild’. (Client: Firefox Browser)*
+*Figure 3: Review of ‘The Ice Age Adventures of Buck Wild’. (Client: Firefox Browser)*
 
 This API implements REST principles. Supported request formats are URI Query String/CRUD. Supported response formats are JSON and XML. It makes us of the hypermedia concept. We tried out the NYT API to know more about the hypermedia concept used. This is the result when we input the query “conjuring” in the movie's name and API call retrieves a list of review articles. This list includes the author's name, publication date, updating time, links to the review article, and also multimedia images. These links make the clients interact seamlessly to navigate instead of making the URIs on their own.
 
 ![NYT Movie Review example API call](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/NYTimesPostmanRequest.png) 
 
-*Figure 3: Example API call for movie “Conjuring” on NYT Movie Review. (Client: Postman)*
+*Figure 4: Example API call for movie “Conjuring” on NYT Movie Review. (Client: Postman)*
 
 
 
@@ -63,7 +70,7 @@ This API implements REST principles. Supported request formats are URI Query Str
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Write Overview + Alignment/Upload of the group work|Samuel Knaus|4| 
-|||| 
-|Write API uses + Alignment/Upload of the group work|Jonah Siedler|4| 
-|Write Related Work|Jawad Akhtar|4|
+|Write Overview + Alignment/Upload of the group work|Samuel Knaus|4 hours| 
+|Write Main Concepts and Relations|Marius Diamant|1.5 hours| 
+|Write API uses + Alignment/Upload of the group work|Jonah Siedler|4 hours| 
+|Write Related Work|Jawad Akhtar|4 hours|
