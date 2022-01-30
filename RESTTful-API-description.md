@@ -144,12 +144,11 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 :pencil2: We are providing the functionalities of adding/removing/editing reviews along with adding/deleting movies to users. The users can make their accounts and can also be deleted, which is moderated by admins. Our API is a simple review and commenting on different genres of movies, there are various other APIs that give much more functionalities apart from these.
 
-**Example 1**: Rotten Tomatoes is a website containing information about movies: information, news, reviews and ratings, pictures, etc. The Rotten Tomatoes API provides access to Rotten Tomatoes' ratings and reviews, allowing approved companies and individuals to enrich their applications and widgets with Rotten Tomatoes data.  By implementing the Rotten Tomatoes API, users can access to:
-Critic and Audience Scores. Tomatometer and Audience scores for movies and TV shows.
-Critic Reviews. A sampling of critic reviews for each movie and TV show.
-The supported request formats are JSON, URI Query String/CRUD, XML and response formats are JSON & XML. It is a REST Architectural Style API. In order to access the API, developers have to obtain an API key from Rotten Tomatoes. It’s not a Hypermedia API. Recently, they have made the API token proprietary and requires you to pay a fee yearly to access all the critics review data.
+**Example 1**: Rotten Tomatoes is a website containing information about movies: information, news, reviews and ratings, pictures, etc. The Rotten Tomatoes API provides access to Rotten Tomatoes' ratings and reviews, allowing approved companies and individuals to enrich their applications and widgets with Rotten Tomatoes data. By implementing the Rotten Tomatoes API, users can access critic score and audience scores for movies and TV shows as well as critic reviews. The supported request formats are JSON, URI Query String/CRUD, XML and response formats are JSON & XML. It implements the REST principles. In order to access the API, developers have to obtain an API key from Rotten Tomatoes. Recently, they have made the API token proprietary and requires you to pay a fee yearly to access all the critics review data.
 
-IMAGE
+![Rotten Tomatoes webpage](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/RottenTomatoes.png) 
+
+*Figure 1: Rotten Tomatoes Critic reviews of the Movie ‘See for Me’. (Client: Firefox Browser)*
 
 **Example 2**: The New York Times Movie Review API gives users access to movie reviews by the New York Times critics. The API gives access to over 22,000 New York Times movie reviews from today back to 1924. Using the Movie Reviews API you can query reviews and get data such as byline, critics pick, date updated, mpaa rating, title, headline, opening date, article link, and multimedia.
 
@@ -160,11 +159,15 @@ Examples to access using the API:
 * Get all movie reviews by A. O. Scott: `/critics/A.%20O.%20Scott.json`
 * Get movie critic names: `/critics/all.json`
 
-IMAGE
+![NY Times example movie review](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/NYTimesMovieReview.png) 
 
-The API implements REST principles. Supported request formats are URI Query String/CRUD. Supported response formats are JSON and XML. It makes us of the hypermedia concept. We tried out the NYT API to know more about the hypermedia concept used. This is the result when we input the query “conjuring” in the movie's name and API call retrieves a list of review articles. This list includes the author's name, publication date, updating time, links to the review article, and also multimedia images. These links make the clients interact seamlessly to navigate instead of making the URIs on their own.
+*Figure 2: Review of ‘The Ice Age Adventures of Buck Wild’. (Client: Firefox Browser)*
 
-IMAGE
+This API implements REST principles. Supported request formats are URI Query String/CRUD. Supported response formats are JSON and XML. It makes us of the hypermedia concept. We tried out the NYT API to know more about the hypermedia concept used. This is the result when we input the query “conjuring” in the movie's name and API call retrieves a list of review articles. This list includes the author's name, publication date, updating time, links to the review article, and also multimedia images. These links make the clients interact seamlessly to navigate instead of making the URIs on their own.
+
+![NYT Movie Review example API call](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/NYTimesPostmanRequest.png) 
+
+*Figure 3: Example API call for movie “Conjuring” on NYT Movie Review. (Client: Postman)*
 
 
 
