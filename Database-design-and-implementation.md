@@ -18,7 +18,7 @@ The movie table contains all the movies that users can write a review for. It ca
 |Director|string|-|Name of the movie's director|nullable=False|-| 
 |Length|int|must be > 0|Length of the movie in minutes|nullable=False|-| 
 |ReleaseDate|date|-|Release date of the movie|nullable=False|-| 
-|CategoryID|int|-|Reference to the movie's category|nullable=False|foreignKey(Category.ID)| 
+|CategoryID|int|-|Reference to the movie's category|nullable=False, ondelete=RESTRICT|foreignKey(Category.ID)| 
 
 ### Category
 This table contains all the categories which describe the different genres of movies.
@@ -37,8 +37,8 @@ Stores the reviews that users wrote for certain movies.
 |Rating|int|1..5|Rating from 1 to 5 stars|nullable=False|-| 
 |Comment|text|-|Actual text of the review|nullable=False|-| 
 |Date|date|-|Release date and time of the review|nullable=False|-| 
-|AuthorID|int|-|Reference to the review's author|nullable=False|foreignKey(User.ID)| 
-|MovieID|int|-|Reference to the movie that this review belongs to|nullable=False|foreignKey(Movie.ID)| 
+|AuthorID|int|-|Reference to the review's author|nullable=True, ondelete=SET NULL|foreignKey(User.ID)| 
+|MovieID|int|-|Reference to the movie that this review belongs to|nullable=False, ondelete=CASCADE|foreignKey(Movie.ID)| 
 
 ### User
 This table stores the user credentials and also the roles of the users.
