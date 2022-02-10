@@ -2,7 +2,11 @@
 
 ## Database design
 
-DIAGRAM
+When designing the database we extended and refined the class diagram from [DL1. RESTful API description](https://github.com/SamuelKnaus/MovieReview/wiki/RESTful-API-description) to visualize the database schema for our Movie Review API. 
+
+![Movie Review Class Diagram](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/ClassDiagramV2.jpg)
+
+*Figure 1: Movie Review API: Class Diagramm v2*
 
 ### Movie
 The movie table contains all the movies that users can write a review for. It can be used together with the table _Review_ to match reviews with movies.
