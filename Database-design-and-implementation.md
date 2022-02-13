@@ -55,14 +55,13 @@ This table stores the user credentials and also the roles of the users.
 
 ## Database implementation
 
-:pencil2: Add link to files in the repository
+[https://github.com/SamuelKnaus/MovieReview/tree/master/backend/database](https://github.com/SamuelKnaus/MovieReview/tree/master/backend/database)
 
 
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Database design & implementation + handing in|Jonah Siedler|4| 
+|Database design & implementation + handing in|Samuel Knaus|5| 
+|Readme|Jawad Akthar|1| 
+|Readme|Marius Diamant|1| 
