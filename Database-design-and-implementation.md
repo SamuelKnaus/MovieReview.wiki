@@ -64,4 +64,4 @@ This table stores the user credentials and also the roles of the users.
 |Database design & implementation + handing in|Jonah Siedler|4| 
 |Database design & implementation + handing in|Samuel Knaus|5| 
 |Readme|Jawad Akthar|1| 
-|Readme|Marius Diamant|1| 
+|Readme|Marius Diamant|2,5| 
