@@ -16,7 +16,7 @@ The movie table contains all the movies that users can write a review for. It ca
 |ID|int|-|Unique identifier for each movie|unique, auto-increment|primaryKey|
 |Title|string|-|Title of the movie|nullable=False|-| 
 |Director|string|-|Name of the movie's director|nullable=False|-| 
-|Length|int|must be > 0|Length of the movie in minutes|nullable=False|-| 
+|Length|int|must be > 0|Length of the movie in seconds|nullable=False|-| 
 |ReleaseDate|date|-|Release date of the movie|nullable=False|-| 
 |CategoryID|int|-|Reference to the movie's category|nullable=False, ondelete=RESTRICT|foreignKey(Category.ID)| 
 
