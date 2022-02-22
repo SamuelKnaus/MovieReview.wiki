@@ -1,63 +1,19 @@
-# Important information for Deadline 3
-
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 3** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
-
----
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
-</summary>
-
-<bloquote>
-In this section you must implement a RESTful API. <strong>The minimum requirements are summarized in the&nbsp;<a href="">Minimum Requirements</a>&nbsp;section of the Project Work Assignment. If you do not meet the minimum requirements this section WILL NOT be evaluated. </strong>
-<h3>CHAPTER GOALS</h3>
-<ul>
-<li>Implement a RESTful API</li>
-<li>Write tests for the API</li>
-</ul>
-</bloquote>
-
-</details>
-
----
-<details>
-<summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 20 points)</strong>
-</summary>
-
-<bloquote>
-You can get a maximum of 20 points after completing this section. More detailed evaluation is provided in the evaluation sheet in Lovelace.
-</bloquote>
-
-</details>
-
----
-
 # RESTful API implementation
 
 ## List of implemented resources
 
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-A list of all implemented resources. Consider that you do not need to implement every resource you initially planned. &nbsp; The minimum requirements are summarized in the Minimum requirements section from the Project work assignment. <em>Do not forget to include in the <a href="doc/README.md">README.md</a> file which is the path to access to your application remotely.</em>
-
-</bloquote>
-
-</details>
-
----
-
-:pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
-
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|User Collection|`/api/users`|Fetch all users that exist or create a new user|GET, POST|Yes|
+|User Item|`/api/users/[user_id]`|Fetch user, update or delete it|GET, PUT, DELETE|Yes|
+|User Review Collection|`/api/users/[user_id]/reviews`|Fetch user reviews from a user by ID|GET|Yes|
+|Movie Collection|`/api/movies`|Fetch all movies that exist (can be filtered by category) or create a new movie|GET, POST|Yes|
+|Movie Item|`/api/movies/[movie_id]`|Fetch movie, update or delete it|GET, PUT, DELETE|Yes|
+|Movie Review Collection|`/api/movies/[movie_id]/reviews`|Fetch all reviews for a movie by ID|GET, POST|Yes|
+|Movie Review Item|`/api/movies/[movie_id]/reviews/[review_id]`|Fetch a review of a movie, update or delete it|GET, PUT, DELETE|Yes|
+|Category Collection|`/api/categories`|Fetch all categories that exist|GET, POST|Yes|
+|Category Item|`/api/categories/[category_id]`|Fetch a category, update or delete it|GET, PUT, DELETE|Yes|
+|User Login|`/api/login`|Authenticates a user|POST|No|
 
 ---
 
