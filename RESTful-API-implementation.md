@@ -5,14 +5,14 @@
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |User Collection|`/api/users/`|Fetch all users that exist or create a new user|GET, POST|Yes|
-|User Item|`/api/users/[user_id]/`|Fetch user, update or delete it|GET, PUT, DELETE|Yes|
-|User Review Collection|`/api/users/[user_id]/reviews/`|Fetch user reviews from a user by ID|GET|Yes|
+|User Item|`/api/users/{user_id}/`|Fetch user, update or delete it|GET, PUT, DELETE|Yes|
+|User Review Collection|`/api/users/{user_id}/reviews/`|Fetch user reviews from a user by ID|GET|Yes|
 |Movie Collection|`/api/movies/`|Fetch all movies that exist (can be filtered by category) or create a new movie|GET, POST|Yes|
-|Movie Item|`/api/movies/[movie_id]/`|Fetch movie, update or delete it|GET, PUT, DELETE|Yes|
-|Movie Review Collection|`/api/movies/[movie_id]/reviews/`|Fetch all reviews for a movie by ID|GET, POST|Yes|
-|Movie Review Item|`/api/movies/[movie_id]/reviews/[review_id]/`|Fetch a review of a movie, update or delete it|GET, PUT, DELETE|Yes|
+|Movie Item|`/api/movies/{movie_id}/`|Fetch movie, update or delete it|GET, PUT, DELETE|Yes|
+|Movie Review Collection|`/api/movies/{movie_id}/reviews/`|Fetch all reviews for a movie by ID|GET, POST|Yes|
+|Movie Review Item|`/api/movies/{movie_id}/reviews/{review_id}/`|Fetch a review of a movie, update or delete it|GET, PUT, DELETE|Yes|
 |Category Collection|`/api/categories/`|Fetch all categories that exist|GET, POST|Yes|
-|Category Item|`/api/categories/[category_id]/`|Fetch a category, update or delete it|GET, PUT, DELETE|Yes|
+|Category Item|`/api/categories/{category_id}/`|Fetch a category, update or delete it|GET, PUT, DELETE|Yes|
 |User Login|`/api/login/`|Authenticates a user|POST|No|
 
 ---
