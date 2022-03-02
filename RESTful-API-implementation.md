@@ -11,7 +11,7 @@
 |Movie Item|`/api/movies/{movie_id}/`|Fetch movie, update or delete it|GET, PUT, DELETE|Yes|
 |Movie Review Collection|`/api/movies/{movie_id}/reviews/`|Fetch all reviews for a movie by ID|GET, POST|Yes|
 |Movie Review Item|`/api/movies/{movie_id}/reviews/{review_id}/`|Fetch a review of a movie, update or delete it|GET, PUT, DELETE|Yes|
-|Category Collection|`/api/categories/`|Fetch all categories that exist|GET, POST|Yes|
+|Category Collection|`/api/categories/`|Fetch all categories that exist or create a new category|GET, POST|Yes|
 |Category Item|`/api/categories/{category_id}/`|Fetch a category, update or delete it|GET, PUT, DELETE|Yes|
 |User Login|`/api/login/`|Authenticates a user|POST|No|
 
