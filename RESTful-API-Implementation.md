@@ -40,34 +40,27 @@ We use URL converters for every paramter that is used. They all work in the same
 * **UserConverter**: This converter is used for the endpoint `/api/users/{user_id}`. It simply looks up the user with the passed ID in the database. If no such user is found the endpoint returns the http error 404.
 
 ### Schema Validation
-
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you used JSON schema validation</strong>
-</summary>
-<bloquote>
-Write a short description of your JSON schemas, including key decision making for choosing how to validate each field. 
-</bloquote>
-</details>
-
----
-
-:pencil2: *Write your text here*
-
----
+Most of the schema validation data types is pretty obvious since they match the Python data types. We will go into detail about all special restrictions of the schema in the following section. NOTE: The IDs of the data objects (primary keys) are never included in the JSON schema validation since they are always automatically created by the database and cannot be changed.
+* **Movie length**: This is an integer with the minimum value of 1. Obviously a movie cannot be shorter than 1 second. It describes the length of a movie in seconds.
+* **Movie release date**: This is a string with the format date (YYYY-MM-DD). By defining this format we do not need to check the date format programatically by ourselves.
+* **Review rating**: This is an integer between 1 and 5. We chose this range because our reviews are supposed to have a rating between 1 and 5 stars.
+* **Review date**: This is a string with the format date (YYYY-MM-DD). By defining this format we do not need to check the date format programatically.
+* **Email address**: This is a string with the format email. By defining this format we do not need to check the email format programatically.
+* **Password**: This is a string of the minimum length 6 to enforce a certain security level.
+* **Role**: String out of 2 predefined values to match our defined enum. The accepted values are `Admin` and `Basic User`.
 
 ### Caching
 For the size of our API we do not see the need or benefits of server side caching due to the low volume of requests. In fact, we always want to feed to most up-to-date requests and data to our clients.
 
 ### Authentication
-The authentication logic will be handles by our third component. For this reason we did not implement it just yet. Our plan is to do the validation in the third component, which then uses API requests to fetch the login data for comparison and create new users.
+The authentication logic will be handled by our third component. For this reason we did not implement it yet.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|API implementation + revision before handing in|Jonah Siedler|| 
-|API implementation + revision before handing in|Samuel Knaus|| 
+|API implementation + revision before handing in|Jonah Siedler|16| 
+|API implementation + revision before handing in|Samuel Knaus|15.5| 
 |API documentation| Marius Diamant|12 hours| 
-|API testing|Jawad Thakkar|12.5 hours| 
+|API testing|Jawad Akthar|12.5 hours| 
 
 
