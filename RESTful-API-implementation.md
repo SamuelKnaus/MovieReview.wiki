@@ -9,86 +9,18 @@
 |User Review Collection|`/api/users/{user_id}/reviews/`|Fetch user reviews from a user by ID|GET|Yes|
 |Movie Collection|`/api/movies/`|Fetch all movies that exist (can be filtered by category) or create a new movie|GET, POST|Yes|
 |Movie Item|`/api/movies/{movie_id}/`|Fetch movie, update or delete it|GET, PUT, DELETE|Yes|
-|Movie Review Collection|`/api/movies/{movie_id}/reviews/`|Fetch all reviews for a movie by ID|GET, POST|Yes|
+|Movie Review Collection|`/api/movies/{movie_id}/reviews/`|Fetch all reviews for a movie by ID or create a new review for a movie|GET, POST|Yes|
 |Movie Review Item|`/api/movies/{movie_id}/reviews/{review_id}/`|Fetch a review of a movie, update or delete it|GET, PUT, DELETE|Yes|
 |Category Collection|`/api/categories/`|Fetch all categories that exist or create a new category|GET, POST|Yes|
 |Category Item|`/api/categories/{category_id}/`|Fetch a category, update or delete it|GET, PUT, DELETE|Yes|
 |User Login|`/api/login/`|Authenticates a user|POST|No|
 
----
-
 ## Basic implementation
-<details>
-<summary>
-:computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
-</summary>
+The API implementation can be found here: [https://github.com/SamuelKnaus/MovieReview/blob/master/backend/api.py](https://github.com/SamuelKnaus/MovieReview/blob/master/backend/api.py). Refer to the readme.md in the same folder to learn how it works.
 
-<bloquote>
-<strong>The code repository must contain: </strong>
-<ol>
-	<li>The source code for the RESTful API&nbsp;</li>
-	<li>The external libraries that you have used</li>
-	<li>We recommend to include a set of scripts to setup and run your server </li>
-	<li>A database file or the necessary files and scripts to automatically populate your database.</li>
-	<li>A <a href="documents/README.md">README.md</a> file containing:
-		<ul>
-			<li>Dependencies (external libraries)</li>
-			<li>How to setup the framework.</li>
-			<li>How to populate and setup the database.</li>
-			<li>How to setup (e.g. modifying any configuration files) and run your RESTful API.</li>
-			<li>The URL to access your API (usually <em>nameofapplication/api/version/</em>)=&gt; the path to your application.</li>
-		</ul>
-	</li>
-</ol>
-<strong>NOTE: Your code MUST be clearly documented. </strong>For each public method/function you must provide: a short description of the method, input parameters, output parameters, exceptions (when the application can fail and how to handle such fail). 
-&nbsp;<strong>In addition should be clear which is the code you have implemented yourself and which is the code that you have borrowed from other sources. Always provide a link to the original source. This includes links to the course material.</strong>
-</bloquote>
-
-</details>
-
----
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
-
----
 
 ### RESTful API testing
-<details>
-<summary>
-:computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
-</summary>
-
-<bloquote>
-<strong>The code repository must contain: </strong>
-<ol>
-	<li>The code to test your RESTful API (Functional test)
-		<ul>
-			<li>The code of the test MUST be commented indicating what you are going to test in each test case.</li>
-			<li>The test must include values that force error messages</li>
-		</ul>
-	</li>
-	<li>The external libraries that you have used</li>
-	<li>We recommend to include a set of scripts to execute your tests.</li>
-	<li>A database file or the necessary files and scripts to automatically populate your database.</li>
-	<li>A <a href="documents/README.md">README.md</a> file containing:
-		<ul>
-			<li>Dependencies (external libraries)</li>
-			<li>Instructions on how to run the different tests for your application.</li>
-		</ul>
-	</li>
-</ol>
-Do not forget to include in the <a href="doc/README.md">README.md</a> the instructions on how to run your tests. Discuss briefly which were the main errors that you detected thanks to the functional testing.
-
-Remember that you MUST implement a functional testing suite. A detailed description of the input / output in the a REST client plugin.
-
-In this section it is your responsibility that your API handles requests correctly. All of the supported methods for each resource should work. You also need to show that invalid requests are properly handled, and that the response codes are correct in each situation.
-</bloquote>
-
-</details>
-
----
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
-
----
+The file for testing our API can be found here: Refer to the readme.md in the same folder to learn how it works.
 
 ## REST conformance
 
@@ -156,45 +88,17 @@ Write a short description of your JSON schemas, including key decision making fo
 ---
 
 ### Caching
-
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you implemented server side caching</strong>
-</summary>
-<bloquote>
-Explain your caching decisions here. Include an explanation for every GET method in your API, explaining what is cached (or why it is not cached), and how long is it cached (and why). If you are using manual cache clearing, also explain when it happens.
-</bloquote>
-</details>
-
----
-
-:pencil2: *Write your text here*
-
----
+For the size of our API we do not see the need or benefits of server side caching due to the low volume of requests. In fact, we always want to feed to most up-to-date requests and data to our clients.
 
 ### Authentication
-
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you implemented authentication</strong>
-</summary>
-<bloquote>
-Explain your authentication scheme here. Describe the authentication requirements for each resource in your API, and your reasoning for the decisions. In addition, provide a plan for how API keys will be distributed, even if the distribution is not currently implemented.
-</bloquote>
-</details>
-
----
-
-:pencil2: *Write your text here*
-
----
+The authentication logic will be handles by our third component. For this reason we did not implement it just yet. Our plan is to do the validation in the third component, which then uses API requests to fetch the login data for comparison and create new users.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|API implementation + revision before handing in|Jonah Siedler|| 
+|API implementation + revision before handing in|Samuel Knaus|| 
+|API documentation| Marius Diamant|12 hours| 
+|API testing|Jawad Thakkar|12.5 hours| 
 
 
