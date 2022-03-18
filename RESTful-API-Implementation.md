@@ -30,8 +30,6 @@ Refer to the readme.md in the same folder to learn how it works.
 * **Statelessness**: Our backend does not hold any state. Instead, everything is extracted to a database. Therefore, we do not need any sessions and every request is handled in the same way, regardless of its origin. The only use case where we would have the need to have some stateful information would be user authentication. This will be handled later via authentication tokens, though. Therefore the API will remain stateless.
 
 ## Extras
-No extra feature were implemented (third component will be used for user authentication).
-
 ### URL Converters
 We use URL converters for every paramter that is used. They all work in the same way. Object IDs (primary keys) are translated to actual Python objects via looking them up in the database. We decided to use the converter mechanism to keep the actual endpoint methods smaller and therefore more readable. There is one trade-off we have to mention. Usually PUT methods create new database objects in case they do not exist yet. In our case it return a 404 error instead. We are going to describe the parameters in more detail now:
 * **CategoryConverter**: This converter is used for the endpoint `/api/categories/{category_id}`. It simply looks up the category with the passed ID in the database. If no such category is found the endpoint returns the http error 404.
