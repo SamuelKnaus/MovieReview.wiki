@@ -36,7 +36,7 @@ Stores the reviews that users wrote for certain movies.
 |ID|int|-|Unique identifier for each movie|unique, auto-increment|primaryKey|
 |Rating|int|1..5|Rating from 1 to 5 stars|nullable=False|-| 
 |Comment|text|-|Actual text of the review|nullable=False|-| 
-|Date|date|-|Release date and time of the review|nullable=False|-| 
+|Date|datetime|-|Release date and time of the review|nullable=False|-| 
 |AuthorID|int|-|Reference to the review's author|nullable=True, ondelete=SET NULL|foreignKey(User.ID)| 
 |MovieID|int|-|Reference to the movie that this review belongs to|nullable=False, ondelete=CASCADE|foreignKey(Movie.ID)| 
 
