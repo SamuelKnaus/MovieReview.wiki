@@ -59,6 +59,6 @@ The authentication logic will be handled by our third component. For this reason
 |API implementation + revision before handing in|Jonah Siedler|16 hours| 
 |API implementation + revision before handing in|Samuel Knaus|15.5 hours| 
 |API documentation| Marius Diamant|12 hours| 
-|API testing|Jawad Akthar|12.5 hours| 
+|API testing|Jawad Akhtar|12.5 hours| 
 
 
