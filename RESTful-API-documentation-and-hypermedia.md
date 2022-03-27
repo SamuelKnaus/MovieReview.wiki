@@ -88,7 +88,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Hypermedia implementation|Jonah Siedler|| 
-|Implementation/documentation/reviewing|Samuel Knaus|| 
-|Hypermedia documentation|Marius Diamant|| 
+|Hypermedia implementation|Jonah Siedler|16 hours| 
+|Implementation/documentation/reviewing|Samuel Knaus|12 hours| 
+|Hypermedia documentation|Marius Diamant|8 hours| 
 |Meeting, making & editing|Jawad Akhtar|7 hours| 
