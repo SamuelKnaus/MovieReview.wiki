@@ -46,20 +46,6 @@ You can get a maximum of 15 points after completing this section. More detailed 
 # RESTful API documentation
 
 ## Resource relations
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-Include a state diagram of your application, in which each resource is a state. Describe also the state transitions. To build this diagram you should reuse the diagram created in DL1. You can use online tools such as <a href="https://www.draw.io/">draw.io or <a href="https://www.lucidchart.com/">lucidchart</a> to create the diagrams. You have an example in the following image
-
-<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Forum_state_diagram.png"></img>
-
-</bloquote>
-
-</details>
-
 ---
 
 :pencil2: *Draw here your state machine diagram*
@@ -67,40 +53,7 @@ Include a state diagram of your application, in which each resource is a state. 
 ---
 
 ## API design
-
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-<p>Use any of the tools presented in Exercise 3 to document the API. 
-
-For all resources you must cover:
-<ul>
-<li>The possible HTTP methods exposed by this resource</li>
-<li>The headers in the request and responses</li>
-<li>The media type utilized (in the response Content-Type header). If you are utilizing your own media-type you must describe it in the section Own media type implementation.</li>
-<li>If you are using an hypermedia type you must provide the profile utilized, including. 
-<ul>
-<li>Link relations. Include methods and format of the requests if they are defined in the media type. Use as much as possible IANA defined relations.</li>
-<li>Semantic descriptors. If you utilize a descriptor used in some other profile (e.g. <a href="http://schema.org/docs/schemas.html">schema.org</a>) provide the link. </li>
-<li>If you are extending other profiles, do not forget to link to the extended profile.</li></ul></li>
-<li>The format of the HTTP response body, providing a clear example. If necessary, comment the example.</li>
-<li>The format of the HTTP request body (just for PUT/POST), providing a clear example. If necessary, comment the example.</li>
-<li>The error conditions, status code and format of the error response, providing a clear example.</li></ul>
-
-</bloquote>
-
-</details>
-
----
-
-
-:pencil2: <strong>Put the link to your API documentation here</strong>
-
-
----
+API Documentation: [https://github.com/SamuelKnaus/MovieReview/blob/master/api_documentation.yml](https://github.com/SamuelKnaus/MovieReview/blob/master/api_documentation.yml)
 
 ## Hypermedia Implementation
 
