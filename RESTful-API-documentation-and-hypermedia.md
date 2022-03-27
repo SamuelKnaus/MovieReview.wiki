@@ -47,7 +47,17 @@ You can get a maximum of 15 points after completing this section. More detailed 
 
 ## Resource relations
 ### Custom relations
-* delete: moviereviewmeta:delete
+The custom relations are defined in the namespace moviereviewmeta. The definitions can also be found in the application itself via the link _/moviereviewmeta/link-relations/_. In the following is a list of all custom keys. Every under key can be found [here](https://www.iana.org/assignments/link-relations/link-relations.xhtml).
+* add-review: Refers to a resource which can be used to create a new user
+* users-all: Refers to the list of all existing users
+* add-review: Refers to a resource which can be used to create a new movie
+* movie-all: Refers to the list of all existing movies
+* add-review: Refers to a resource which can be used to create a new category
+* categories-all: Refers to the list of all existing categories
+* add-review: Refers to a resource which can be used to create a new review
+* reviews-for-movie: Refers to the list of all reviews written by a specific user
+* reviews-of-user: Refers to the list of all existing users written for a specific movie
+* delete: Refers to a resource that can be used to delete the link's context
 
 ![API Map](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/APIMap.png)
 
