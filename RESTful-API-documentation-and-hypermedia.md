@@ -64,7 +64,7 @@ The custom relations are defined in the namespace moviereviewmeta. The definitio
 *Figure 1: Movie Review API Map*
 
 ## API design
-API Documentation: [https://github.com/SamuelKnaus/MovieReview/blob/master/api_documentation.yml](https://github.com/SamuelKnaus/MovieReview/blob/master/api_documentation.yml)
+The API is documented using Swagger, which implements the OpenAPI Specification. The file can be found here [here](https://github.com/SamuelKnaus/MovieReview/blob/master/api_documentation.yml).
 
 ## Hypermedia Implementation
 
