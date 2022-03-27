@@ -42,10 +42,10 @@ Most of the schema validation data types is pretty obvious since they match the 
 * **Movie length**: This is an integer with the minimum value of 1. Obviously a movie cannot be shorter than 1 second. It describes the length of a movie in seconds.
 * **Movie release date**: This is a string with the format date (YYYY-MM-DD). By defining this format we do not need to check the date format programatically by ourselves.
 * **Review rating**: This is an integer between 1 and 5. We chose this range because our reviews are supposed to have a rating between 1 and 5 stars.
-* **Review date**: This is a string with the format date (YYYY-MM-DD). By defining this format we do not need to check the date format programatically.
+* **Review date**: This is a string with the format date-time (ISO-8601). By defining this format we do not need to check the date format programatically.
 * **Email address**: This is a string with the format email. By defining this format we do not need to check the email format programatically.
 * **Password**: This is a string of the minimum length 6 to enforce a certain security level.
-* **Role**: String out of 2 predefined values to match our defined enum. The accepted values are `Admin` and `Basic User`.
+* **Role**: String out of 2 predefined values to match our defined enum. The accepted values are `ADMIN` and `BASIC_USER`.
 
 ### Caching
 For the size of our API we do not see the need or benefits of server side caching due to the low volume of requests. In fact, we always want to feed to most up-to-date requests and data to our clients.
