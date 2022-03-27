@@ -49,7 +49,7 @@ This table stores the user credentials and also the roles of the users.
 |Username|string|-|Unique username for identification|unique, nullable=False|-| 
 |EmailAddress|string|Follows the format `a@b.c`|User's email address|unique, nullable=False|-| 
 |Password|string|-|Hashed user password|nullable=False|-| 
-|Role|enum|Value is in {'Admin', 'BasicUser'}|Role of the user - Admins have privileges|nullable=False|-| 
+|Role|enum|Value is in {'ADMIN', 'BASIC_USER'}|Role of the user - Admins have privileges|nullable=False|-| 
 
 
 
