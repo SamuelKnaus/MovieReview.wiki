@@ -46,11 +46,12 @@ You can get a maximum of 15 points after completing this section. More detailed 
 # RESTful API documentation
 
 ## Resource relations
----
+### Custom relations
+* delete: moviereviewmeta:delete
 
-:pencil2: *Draw here your state machine diagram*
+![API Map](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/APIMap.png)
 
----
+*Figure 1: Movie Review API Map*
 
 ## API design
 API Documentation: [https://github.com/SamuelKnaus/MovieReview/blob/master/api_documentation.yml](https://github.com/SamuelKnaus/MovieReview/blob/master/api_documentation.yml)
