@@ -47,7 +47,7 @@ You can get a maximum of 15 points after completing this section. More detailed 
 
 ## Resource relations
 ### Custom relations
-The custom relations are defined in the namespace moviereviewmeta. The definitions can also be found in the application itself via the link _/moviereviewmeta/link-relations/_. In the following is a list of all custom keys. Every under key can be found [here](https://www.iana.org/assignments/link-relations/link-relations.xhtml).
+The custom relations are defined in the namespace moviereviewmeta. The definitions can also be found in the application itself via the link `/moviereviewmeta/link-relations/`. In the following is a list of all custom keys. Every other key can be found [here](https://www.iana.org/assignments/link-relations/link-relations.xhtml).
 * add-review: Refers to a resource which can be used to create a new user
 * users-all: Refers to the list of all existing users
 * add-review: Refers to a resource which can be used to create a new movie
@@ -64,9 +64,16 @@ The custom relations are defined in the namespace moviereviewmeta. The definitio
 *Figure 1: Movie Review API Map*
 
 ## API design
-The API is documented using Swagger, which implements the OpenAPI Specification. The file can be found here [here](https://github.com/SamuelKnaus/MovieReview/blob/master/api_documentation.yml).
+The API is documented using Swagger, which implements the OpenAPI Specification. The file can be found [here](https://github.com/SamuelKnaus/MovieReview/blob/master/api_documentation.yml).
 
 ## Hypermedia Implementation
+We decided to use Mason for our hypermedia implementation, simply because we wanted to stick to the format introduced in the exercises. That way we have good examples and support in case of questions. In the following, I explain the reason for custom link relations:
+* all-*/reviews-of-user/reviews_for-movie: All link-relations that are related to get collection endpoints are bound to a certain database model (user/movie/category/review). Since those models are obviously not defined in any standard we also need to add custom link relations.
+* add-*: The same reason applies as for the link relations above. We need to include the information what kind of resource is created, therefore we need custom keys.
+* delete: There simply is no 'delete' link relation in the standard. SO there is no other way than defining it ourselves.
+Our hypermedia implementation guarantees Connectedness in the sense that every endpoint can be reached by following the controls of the view function. This can simply be checked by following the arrows in our API Map. For example if you want to reach the MovieReviewItem you can find it via the following path:
+
+View function `movie-all->` MovieCollection `item->` MovieItem `reviews-of-movie->` MovieReviewCollection `item->` MovieReviewItem
 
 <details>
 <summary>
