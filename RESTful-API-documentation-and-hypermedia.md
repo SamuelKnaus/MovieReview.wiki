@@ -36,4 +36,4 @@ View function `movie-all->` MovieCollection `item->` MovieItem `reviews-of-movie
 |Hypermedia implementation|Jonah Siedler|16 hours| 
 |Implementation/documentation/reviewing|Samuel Knaus|12 hours| 
 |Hypermedia documentation|Marius Diamant|8 hours| 
-|Meeting, making & editing|Jawad Akhtar|7 hours| 
+|Making & editing API Map|Jawad Akhtar|8 hours| 
