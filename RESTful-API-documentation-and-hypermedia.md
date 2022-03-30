@@ -3,11 +3,11 @@
 ## Resource relations
 ### Custom relations
 The custom relations are defined in the namespace moviereviewmeta. The definitions can also be found in the application itself via the link `/moviereviewmeta/link-relations/`. In the following is a list of all custom keys. Every other key can be found [here](https://www.iana.org/assignments/link-relations/link-relations.xhtml).
-* **add-review**: Refers to a resource which can be used to create a new user
+* **add-user**: Refers to a resource which can be used to create a new user
 * **users-all**: Refers to the list of all existing users
-* **add-review**: Refers to a resource which can be used to create a new movie
+* **add-movie**: Refers to a resource which can be used to create a new movie
 * **movie-all**: Refers to the list of all existing movies
-* **add-review**: Refers to a resource which can be used to create a new category
+* **add-category**: Refers to a resource which can be used to create a new category
 * **categories-all**: Refers to the list of all existing categories
 * **add-review**: Refers to a resource which can be used to create a new review
 * **reviews-for-movie**: Refers to the list of all reviews written by a specific user
