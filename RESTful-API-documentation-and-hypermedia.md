@@ -6,7 +6,7 @@ The custom relations are defined in the namespace moviereviewmeta. The definitio
 * **add-user**: Refers to a resource which can be used to create a new user
 * **users-all**: Refers to the list of all existing users
 * **add-movie**: Refers to a resource which can be used to create a new movie
-* **movie-all**: Refers to the list of all existing movies
+* **movies-all**: Refers to the list of all existing movies
 * **add-category**: Refers to a resource which can be used to create a new category
 * **categories-all**: Refers to the list of all existing categories
 * **add-review**: Refers to a resource which can be used to create a new review
@@ -28,7 +28,7 @@ We decided to use Mason for our hypermedia implementation, simply because we wan
 * **delete**: There simply is no 'delete' link relation in the standard. So there is no other way than defining it ourselves.
 
 Our hypermedia implementation guarantees Connectedness in the sense that every endpoint can be reached by following the controls of the view function. In the same way, there are always links to the resource above. This can simply be checked by following the arrows in our API Map. For example if you want to reach the MovieReviewItem you can find it via the following path:  
-View function `movie-all->` MovieCollection `item->` MovieItem `reviews-of-movie->` MovieReviewCollection `item->` MovieReviewItem.
+View function `movies-all->` MovieCollection `item->` MovieItem `reviews-of-movie->` MovieReviewCollection `item->` MovieReviewItem.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
