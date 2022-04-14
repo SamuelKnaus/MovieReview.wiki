@@ -60,7 +60,11 @@ Our API uses SimpleCaching, which means that the responses of get endpoints are 
 * `/api/current-user`: No requests are cached. This endpoints only returns the user object which is obtained by validating the authentication token. Since this validation cannot be cached (if so we would have a potential security issue) and the endpoint does not contain any other logic we would not benefit from caching.
 
 ### Authentication
-The authentication logic will be handled by our third component. For this reason we did not implement it yet.
+The authentication logic of our application is mainly handled by our third component, which acts as Identity Provider (IP). Therefore all the user logic is maintained in a separate database maintained by the IP. To authenticate, a client uses the login functionality of the third component to retrieve a personal JWT token. This token can then be used as API key for our backend by sending it as Authorization header in a request. In order to validate the token, our API makes another call to the IP which returns the User object or and HTTP error (401) in case of invalid tokens. This security scheme is based on the widely used OpenId-Connect approach (in a more simple form of course). Tokens are valid for only one hour, after that one needs to login again. The token generation requires the knowledge of a server secret which is only known by the Identity Provider. That way, it is guaranteed that the IP is the only instance which can generate valid tokens. This whole authentication scheme is explained in the following diagram:
+
+![Security Schema Diagram](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/SecurityScheme.png)
+
+In order actually enable authentication for endpoints in our API, we added a python decorator that checks the validity of tokens (by using the IP) and also checks if the required user role is given. In case of failures it returns either a 401 or a 403 HTTP error. 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
