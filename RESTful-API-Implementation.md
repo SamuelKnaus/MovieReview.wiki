@@ -48,7 +48,16 @@ Most of the schema validation data types is pretty obvious since they match the 
 * **Role**: String out of 2 predefined values to match our defined enum. The accepted values are `ADMIN` and `BASIC_USER`.
 
 ### Caching
-For the size of our API we do not see the need or benefits of server side caching due to the low volume of requests. In fact, we always want to feed to most up-to-date requests and data to our clients.
+Our API uses SimpleCaching, which means that the responses of get endpoints are cached non-persistently. Since we have a rather small API with only very few logic (which therefore take only a few milliseconds) in the get endpoints (basically only database queries) this simple mechanism is sufficient. Since this caching mechanism means that everything is stored in the servers runtime memory we have a rather short caching time of only one hour to prevent memory overflows. This time is longer than the expected time span a user spends using our application. In the following we explain for every GET endpoint why we decided to use caching or not. In this context, caching means that the entire response for the exact url including the url parameters is cached.:
+* `/api/categories`: All requests are cached. The cache gets invalidated when a new category is created or an existing one is edited or deleted.
+* `/api/categories/{category_id}`: All requests are cached. The cache gets invalidated when the referred category object is edited or deleted.
+* `/api/movies`: All requests are cached. The cache gets invalidated when a new movie is created or an existing one is edited or deleted.
+* `/api/movies/{movie_id}`: All requests are cached. The cache gets invalidated when the referred movie object is edited or deleted.
+* `/api/users/{user_id}/reviews`: All requests are cached. The cache gets invalidated when this specific user creates a new review or an existing one (again only from this user) is edited or deleted.
+* `/api/movies/{movie_id}/reviews`: All requests are cached. The cache gets invalidated when a new review for this specific movie is created or an existing one (again only for this movie) is edited or deleted.
+* `/api/movies/{movie_id}/reviews/{review_id}`: All requests are cached. The cache gets invalidated when the referred review object is edited or deleted.
+* `/api/users/*`: No requests are cached. The reason is, that all user requests are forwarded to the third component. Therefore we never know if user objects were created/edited/deleted by direct API calls to the Identity Provider. Therefore, any form of caching would bring the risk of having outdated information.
+* `/api/current-user`: No requests are cached. This endpoints only returns the user object which is obtained by validating the authentication token. Since this validation cannot be cached (if so we would have a potential security issue) and the endpoint does not contain any other logic we would not benefit from caching.
 
 ### Authentication
 The authentication logic will be handled by our third component. For this reason we did not implement it yet.
