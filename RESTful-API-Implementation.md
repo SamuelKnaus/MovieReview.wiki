@@ -64,7 +64,19 @@ The authentication logic of our application is mainly handled by our third compo
 
 ![Security Schema Diagram](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/SecurityScheme.png)
 
-In order actually enable authentication for endpoints in our API, we added a python decorator that checks the validity of tokens (by using the IP) and also checks if the required user role is given. In case of failures it returns either a 401 or a 403 HTTP error. 
+In order actually enable authentication for endpoints in our API, we added a python decorator that checks the validity of tokens (by using the IP) and also checks if the required user role is given. In case of failures it returns either a 401 or a 403 HTTP error.
+
+The following section describes the authentication and authorization requirements for each endpoint:
+* `/api/categories`: The GET endpoints doesn't require any kind of authentication because this is public information. The POST endpoint on the other hand requires the user to be an administrator, since the maintenance of categories is the right of admins only.
+* `/api/categories/{category_id}`: The GET endpoints doesn't require any kind of authentication because this is public information. The PUT and DELETE endpoint on the other hand require the user to be an administrator, since the maintenance of categories is the right of admins only.
+* `/api/movies`: The GET endpoints doesn't require any kind of authentication because this is public information. The POST endpoint on the other hand requires the user to be an administrator, since the maintenance of movies is the right of admins only.
+* `/api/movies/{movie_id}`: The GET endpoints doesn't require any kind of authentication because this is public information. The PUT and DELETE endpoint on the other hand require the user to be an administrator, since the maintenance of movies is the right of admins only.
+* `/api/users`: The GET endpoints requires the user to be an administrator because the user list is sensitive information. The POST endpoint on the other hand doesn't require any kind of authentication, since anybody should be able to sign-up for the application.
+* `/api/users/{username}`: All endpoints require the user to be an administrator or to be the user with the given username, since no non-admin should be able to edit other users account.
+* `/api/current-user`: This GET endpoint requires the user to be logged in, otherwise there would be no information to be returned.
+* `/api/users/{user_id}/reviews`: This GET endpoints doesn't require any kind of authentication. While on the first sight it seems to make sense to restrict this endpoint, it doesn't because this kind of information is publicly available anyway by using the endpoint `GET /api/movies/{movie_id}/reviews`. Restricting this endpoint would not add any more security.
+* `/api/movies/{movie_id}/reviews`: The GET endpoints doesn't require any kind of authentication because this is public information. The POST endpoint on the other hand requires the user to be logged in. It also throws an error if a non-admin user tries to add a review in the name of another user.
+* `/api/movies/{movie_id}/reviews/{review_id}`: The GET endpoints doesn't require any kind of authentication because this is public information. The PUT and DELETE endpoints on the other hand require the user to be the original author of the review or an admin user. That way we prevent non-admin users from maintaining other users reviews. 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
