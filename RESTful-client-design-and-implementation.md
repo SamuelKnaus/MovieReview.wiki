@@ -158,43 +158,20 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ## Service description
 ### Overview
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
+Our third component is an authentication provider. It is a standalone API and is used by the client and the backend to authenticate and login users. In the following you can read what happens under the hood when a user tries to login.
+1. When a user tries to login to the client application, the client sends an API request to the authentication provider.
+2. The authentication provider then validates the user credentials and generates a JWT token for the user.
+3. After that, the authentication provider responds with the token to the client.
+4. Now that the token was created the client sends a request to the backend with the JWT token as authentication header.
+5. The backend send a validation request the authentication provider to validate the token that was sent from the client application.
+6. The authentication provider returns the user object to the backend if the token is valid.
+7. The backend then checks the role requirements.
+8. Finally, the backend sends a response to the client application.
 
-<bloquote>
-You must provide a description of the service. You must clarify which are the goals of the service and how it interacts with your API (and possibly the client). The service can be autonomous entity that does some automated work on the API (data cleaning, calculating composites etc.), or it can be commanded from the client interface to perform heavier tasks that would clog the API server itself (statistics generation, recommendation algorithms etc.). 
-
-</bloquote>
-
-</details>
-
----
-
-:pencil2: *Write your description here*
-
----
 
 ### Functional requirements
 
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-Provide a diagram that shows how the service communicates with other parts in the ecosystem.
-
-</bloquote>
-
-</details>
-
----
-
-:pencil2: *Put your diagram here*
-
----
+![](https://github.com/SamuelKnaus/MovieReview/raw/master/uploads/wiki/SecurityScheme.png)
 
 
 ## Resources allocation
