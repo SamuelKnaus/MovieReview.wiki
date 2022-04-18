@@ -28,6 +28,8 @@ We decided to use Mason for our hypermedia implementation, simply because we wan
 * **\*-all/reviews-of-user/reviews-for-movie**: All link-relations that are related to get collection endpoints are bound to a certain database model (user/movie/category/review). Since those models are obviously not defined in any standard we also need to add custom link relations.
 * **add-***: The same reason applies as for the link relations above. We need to include the information what kind of resource is created, therefore we need custom keys.
 * **delete**: There simply is no 'delete' link relation in the standard. So there is no other way than defining it ourselves.
+* **login**: The login link relation refers to a different server - namely the authentication provider. Since this is rather uncommon we need to have a custom relation to explain this .
+* **current-user**: There is no existing link relation for something like a current user object. Since this also refers to our self-defined user object, we need to create a custom link relation for it.
 
 Our hypermedia implementation guarantees Connectedness in the sense that every endpoint can be reached by following the controls of the view function. In the same way, there are always links to the resource above. This can simply be checked by following the arrows in our API Map. For example if you want to reach the MovieReviewItem you can find it via the following path:  
 View function `movies-all->` MovieCollection `item->` MovieItem `reviews-of-movie->` MovieReviewCollection `item->` MovieReviewItem.
