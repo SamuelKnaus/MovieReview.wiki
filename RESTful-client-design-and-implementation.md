@@ -1,45 +1,4 @@
-# Important information for Deadline 5
-
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 5** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
-
----
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
-</summary>
-
-<bloquote>
-In this section your group must design, implement and test a client application that uses the RESTful API implemented by you. If you utilize HTML and JavaScript, it is mandatory that the HTML is contained in static files. It means that your server cannot generate HTML dynamically (using PHP or JSP).  All modifications made to the webpage must be done in the client side using javascript. Of course,  you can use anchors (<a>) to load a new URL. Please, consider  the <a href="http://en.wikipedia.org/wiki/Same_origin_policy">Same Origin Policy"</a>  because it might cause problems to your client implementation. It is recommend to host the files in a local HTTP server and not directly in your file system. We will give you more instructions in Exercise 4. 
-
-</strong>
-<h3>CHAPTER GOALS</h3>
-<ul>
-<li>Learn how to use APIs</li>
-<li>Implement a client that uses the project API</li>
-</ul>
-</bloquote>
-
-</details>
-
----
-
-<details>
-<summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 35 points)</strong>
-</summary>
-
-<bloquote>
-You can get a maximum of 25 points after completing this section for your client. In addition you can score 10 additional points for implementing an auxiliary service.
-</bloquote>
-
-</details>
-
----
-
 # RESTful Client
-
-
 ## Client application description
 ### Overview
 <details>
@@ -177,8 +136,7 @@ Our third component is an authentication provider. It is a standalone API and is
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||Jonah Siedler|| 
+||Samuel Knaus|| 
+||Marius Diamant|| 
+||Jawad Akhtar|| 
