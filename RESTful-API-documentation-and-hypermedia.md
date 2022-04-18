@@ -21,7 +21,7 @@ The custom relations are defined in the namespace moviereviewmeta. The definitio
 *Figure 1: Movie Review API Map*
 
 ## API design
-The API is documented using Swagger, which implements the OpenAPI Specification. The file can be found [here](https://github.com/SamuelKnaus/MovieReview/blob/master/api_documentation.yml).
+The API is documented using Swagger, which implements the OpenAPI Specification. The file can be found [here](https://github.com/SamuelKnaus/MovieReview/blob/master/backend/static/api_documentation.yml).
 
 ## Hypermedia Implementation
 We decided to use Mason for our hypermedia implementation, simply because we wanted to stick to the format introduced in the exercises. That way we have good examples and support in case of questions. In the following, I explain the reason for custom link relations:
