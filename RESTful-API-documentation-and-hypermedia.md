@@ -3,6 +3,8 @@
 ## Resource relations
 ### Custom relations
 The custom relations are defined in the namespace moviereviewmeta. The definitions can also be found in the application itself via the link `/moviereviewmeta/link-relations/`. In the following is a list of all custom keys. Every other key can be found [here](https://www.iana.org/assignments/link-relations/link-relations.xhtml).
+* **login**: Refers to the external login resource provided by the authentication provider.
+* **current-user**: Refers to the resource that can be used to retrieve information about the currently logged-in user
 * **add-user**: Refers to a resource which can be used to create a new user
 * **users-all**: Refers to the list of all existing users
 * **add-movie**: Refers to a resource which can be used to create a new movie
