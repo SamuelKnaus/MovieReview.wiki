@@ -1,9 +1,9 @@
 # RESTful Client
 ## Client application description
 ### Overview
-Our client is a React application that can be used to read and write movie reviews. If you are currently not logged in you can choose a movie from the list and read the existing reviews. There is also the possibility to log in which allows you to write reviews for any given movie, edit your own review, or delete reviews that were written by yourself. Additionally you can go to your profile page where you can see personal data and all the reviews you have written so far.
+Our client is a React application that can be used to read and write movie reviews. If you are currently not logged in you can choose a movie from the list and read the existing reviews. There is also the possibility to log in which allows you to write reviews for any given movie, edit your own review, or delete reviews that were written by yourself. Additionally, you can go to your profile page where you can see personal data and all the reviews you have written so far. Finally, admin users have special rights so they can edit and delete the reviews by anyone else.
 
-All the movie and review data is served through our Movie Review API which we described in the previous sections of this Wiki. The client takes full advantage of the Hypermedia concept to request the data it needs.
+All the movie and review data is served through our Movie Review API which we described in the previous sections of this Wiki. The client takes full advantage of the Hypermedia concept to request the data it needs. Therefore, no hard-coded links are used!
 
 The authentication and login is handled by our third component (authentication provider) which interacts with both the backend and client. Find more details on the authentication provider below.
 
