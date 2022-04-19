@@ -51,11 +51,11 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Client implementation
 |**Movie List** | **Single Review**|
 |:------: |:----------:|
-|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_movie_list.png)|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_single_review.png)| 
+|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_movie_list.jpg)|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_single_movie.jpg)| 
 
 |**Login Screen** | **Profile Page**|
 |:------: |:----------:|
-|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_login_screen.png)|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_profile_page.png)| |
+|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_login_screen.jpg)|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_user_profile.jpg)| |
 
 # Auxiliary Service
 
