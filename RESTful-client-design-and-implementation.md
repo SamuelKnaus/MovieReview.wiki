@@ -57,6 +57,10 @@ Draw the screen workflow of your client (which are the possible screens that you
 |:------: |:----------:|
 |![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_login_screen.jpg)|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_user_profile.jpg)| |
 
+|**Add Review** | **Delete Review**|
+|:------: |:----------:|
+|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_add_review.jpg)|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_delete_review.jpg)| |
+
 # Auxiliary Service
 
 
