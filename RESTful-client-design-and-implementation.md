@@ -49,40 +49,13 @@ Draw the screen workflow of your client (which are the possible screens that you
 :pencil2: *Add your diagrams here*
 
 ## Client implementation
+|**Movie List** | **Single Review**|
+|:------: |:----------:|
+|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_movie_list.png)|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_single_review.png)| 
 
-<details>
-<summary>
-:computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
-</summary>
-
-<bloquote>
-<strong>The code repository must contain: </strong>
-<ol>
-	<li>The source code for the client application.&nbsp;</li>
-	<li>External libraries. You can also report them in the <a href="doc/README.md">README.md</a> if the libraries are very big or need to be installed.</li>
-	<li>The code for testing the application (if it exists).</li>
-	<li>We recommend to include a set of scripts to run your application and tests.</li>
-	<li>A <a href="doc/README.md">README.md</a> file containing:
-		<ul>
-			<li>Dependencies (external libraries)</li>
-			<li>How to setup/install the client</li>
-			<li>How to configure and run the client</li>
-			<li>How to run the different tests of your client (if you have implemented unit testing)</li>
-		</ul>
-	</li>
-</ol>
-<strong>NOTE: Your code MUST be clearly documented. </strong>For each public method/function you must provide: a short description of the method, input parameters, output parameters, exceptions (when the application can fail and how to handle such fail). Check Exercise 4 for examples on how to document the code.
-<strong> addition, should be clear which is the code you have implemented yourself and which is the code that you have borrowed from other sources.</strong>
-</bloquote>
-
-</details>
-
----
-
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
-
----
-
+|**Login Screen** | **Profile Page**|
+|:------: |:----------:|
+|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_login_screen.png)|![](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/mr_profile_page.png)| |
 
 # Auxiliary Service
 
