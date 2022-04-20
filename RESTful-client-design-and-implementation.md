@@ -14,43 +14,6 @@ The authentication and login is handled by our third component (authentication p
 ### GUI layout and Screen Workflow
 ![GUI design](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/movie_review_work_flow.png)
 
-### GUI layout
-
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-Draw a diagram of the client layout. Students can use any software they want to do the sketching. For more professional-like design, students can use any wireframing tool available in Internet. Some of them can be found from <a href="http://webdesignledger.com/tools/13-super-useful-ui-wireframe-tools">http://webdesignledger.com/tools/13-super-useful-ui-wireframe-tools</a>. <a href="http://pencil.evolus.vn/Default.html">Pencil </a>is free, open source and easy to use. Other options are Visio and Balsamiq (you need a license). You can also create the UI using a paper and a pencil and scan the resulting drawing.
-</bloquote>
-
-</details>
-
----
-
-:pencil2: *Add your diagrams here*
-
----
-
-### Screen workflow
-
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-Draw the screen workflow of your client (which are the possible screens that you can access from one specific screen?)
-
-</bloquote>
-
-</details>
-
----
-
-:pencil2: *Add your diagrams here*
-
 ## Client implementation
 |**Movie List** | **Single Review**|
 |:------: |:----------:|
