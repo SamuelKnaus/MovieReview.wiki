@@ -51,7 +51,7 @@ Our third component is an authentication provider. It is a standalone API and is
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Jonah Siedler|| 
-||Samuel Knaus|| 
-||Marius Diamant|| 
-||Jawad Akhtar|| 
+||Jonah Siedler|50 hours| 
+||Samuel Knaus|50 hours| 
+||Marius Diamant|8 hours| 
+||Jawad Akhtar|8 hours| 
