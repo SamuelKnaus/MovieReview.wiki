@@ -8,9 +8,12 @@ All the movie and review data is served through our Movie Review API which we de
 The authentication and login is handled by our third component (authentication provider) which interacts with both the backend and client. Find more details on the authentication provider below.
 
 ### Functional requirements
-Use Case Diagram
+![Use Case Diagram](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/UseCaseDiagramGUI.png)
 
 ## Client design
+### GUI layout and Screen Workflow
+![GUI design](https://github.com/SamuelKnaus/MovieReview/blob/master/uploads/wiki/movie_review_work_flow.png)
+
 ### GUI layout
 
 <details>
