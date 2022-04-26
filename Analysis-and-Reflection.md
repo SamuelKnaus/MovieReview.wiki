@@ -83,7 +83,7 @@ I would say the most difficult part would be compiling the complete API hypermed
 As already mentioned we did not struggle much with the project. Especially the frontend was pretty straight forward and also the third component took not much time to implement. Our main difficulty was setting up a proper Python project with a reasonable file structure. A lot of times we had issues with splitting up the code into multiple files because of Import Errors. After spending some time on it we finally managed though and therefore were really happy with having a clean file structure for the backend (and also for the third component). Furthermore it was not easy to coordinate everything via Zoom because half of the team was not in Oulu which is why we actually never met in person. However, we managed and had a great learning experience! - Jonah and Samuel
 
 
-The hardest part of the project on my side was the OpenAPI documentation since I mostly worked on this part. Keeping a document of hundreds of lines relevant and consistent (near a thousand actually) was quite challenging. As I was not on campus, communication with the team members was also a challenge. As Jawad, I think the project plan was also the easiest part.
+The hardest part of the project on my side was the OpenAPI documentation since I mostly worked on this part. Keeping a document of hundreds of lines relevant and consistent (near a thousand actually) was quite challenging. As I was not on campus, communication with the team members was also a challenge. As Jawad, I think the project plan was also the easiest part. - Marius
 
 
 ## Comments about the course
