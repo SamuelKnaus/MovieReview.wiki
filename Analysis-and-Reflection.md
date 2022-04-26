@@ -1,4 +1,4 @@
-# Analysis and reflection
+# Analysis and Reflection
 
 ## Future Work
 
