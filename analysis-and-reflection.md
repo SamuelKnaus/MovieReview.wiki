@@ -115,9 +115,9 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-As a beginner in web technology, I would say that I learned a lot from this course. I wouldn't have opted REST API in my projects, if I wouldn't have taken this course. I learned about core technologies and methods like Flask, Swagger, Postman, App testing, API Maps and Documentations, authorization technologies and pylint.  I would say this was a roller coaster of a complete learning experience.
+As a beginner in web technology, I would say that I learned a lot from this course. I wouldn't have opted REST API in my projects, if I wouldn't have taken this course. I learned about core technologies and methods like Flask, Swagger, Postman, App testing, API Maps and Documentations, authorization technologies and pylint. I would say this was a roller coaster of a complete learning experience. - Jawad
 
-
+The project went as expected so there is not really something we would change. The only thing we might have liked to change would be the programming language for the backend. Of course Python is the most straight forward and a very widely used approach but if we could have chosen freely we would have went with an object-oriented languages like Java or Kotlin and Spring Boot as framework. This is only a personal preference though. We totally understand that is is easier if everybody uses the same language, since otherwise you cannot really guarantee a good support. Furthermore, the things we learned were all framework specific. Since we both already had a basic knowledge of web programming, for us it was more about learning the way Flask implements those patterns. - Jonah and Samuel
 
 ## Comments about the project
 
