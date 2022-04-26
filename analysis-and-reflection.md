@@ -115,7 +115,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+As a beginner in web technology, I would say that I learned a lot from this course. I wouldn't have opted REST API in my projects, if I wouldn't have taken this course. I learned about core technologies and methods like Flask, Swagger, Postman, App testing, API Maps and Documentations, authorization technologies and pylint.  I would say this was a roller coaster of a complete learning experience.
 
 
 
@@ -144,7 +144,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 <bloquote>
 <ul>
-	<li>A short reflective description of the easiest/most difficults parts of the projects <strong>1.0</strong></li>
+	<li>A short reflective description of the easiest/most difficult parts of the projects <strong>1.0</strong></li>
 </ul>
 </bloquote>
 
@@ -154,7 +154,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+I would say the most difficult part would be compiling the complete API hypermedia implementation. Though we were able to make a working implementation quickly, testing, linting and documentations made our work more precise and clean. The easiest part of the project was the project plan!
 
 
 
@@ -192,7 +192,8 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+- The exercise evaluation could be made more understandable. It was difficult sometimes to make an "acceptable" answer even though everything was correct.
+- Would be good if the deadlines, discussions and evaluation points are on Moodle. Because it was kinda unnecessary to check different  platforms for different courses when everything could be done on a single platform.
 
 
 ## Resources allocation
