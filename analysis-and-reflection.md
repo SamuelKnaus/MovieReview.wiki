@@ -129,7 +129,6 @@ The project went as expected so there is not really something we would change. T
 
 <bloquote>
 Comment where you encountered the main difficulties while doing your project work. Discuss about the easiest/most difficult parts of the project. Provide convincing statements.
-
 </bloquote>
 
 </details>
@@ -154,7 +153,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-I would say the most difficult part would be compiling the complete API hypermedia implementation. Though we were able to make a working implementation quickly, testing, linting and documentations made our work more precise and clean. The easiest part of the project was the project plan!
+I would say the most difficult part would be compiling the complete API hypermedia implementation. Though we were able to make a working implementation quickly, testing, linting and documentations made our work more precise and clean. The easiest part of the project was the project plan! - Jawad
+
+As already mentioned we did not struggle much with the project. Especially the frontend was pretty straight forward and also the third component took not much time to implement. Our main difficulty was setting up a proper Python project with a reasonable file structure. A lot of times we had issues with splitting up the code into multiple files because of Import Errors. After spending some time on it we finally managed though and therefore were really happy with having a clean file structure for the backend (and also for the third component). Furthermore it was not easy to coordinate everything via Zoom because half of the team was not in Oulu which is why we actually never met in person. However, we managed and had a great learning experience! - Jonah and Samuel
 
 
 
