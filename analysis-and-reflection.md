@@ -193,15 +193,17 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-- The exercise evaluation could be made more understandable. It was difficult sometimes to make an "acceptable" answer even though everything was correct.
-- Would be good if the deadlines, discussions and evaluation points are on Moodle. Because it was kinda unnecessary to check different  platforms for different courses when everything could be done on a single platform.
+- The exercise evaluation could be made more understandable. It was difficult sometimes to make an "acceptable" answer even though everything was correct. For instance, sometimes specific file names were required but that was not mentioned in the evaluation criteria. We sometimes tried to split up the code in multiple files which worked locally but totally broke the automatic evaluation. Maybe it would be easier to already give a file with the basic code structure and mark the parts where we have to insert our code. 
+- Maybe you could consider moving the course to Moodle instead of Lovelace. For us it is a bit annoying to check different platforms for different courses instead of just having a single point of truth.
+- The third component is a really good idea! That way we actually learn the principles of how multiple systems work together and do not only implement one big system.
+- The Lovelace structure was a bit confusing. For example, it would be easier if the deadlines and the grading requirements were on the same page
 
+Overall, this is a really great course to understand the principles of web development. It is also a great idea to stretch it over two periods since that way you have enough time to implement the milestones. The students also have a lot of freedom to choose topics they are actually interested in what helps a lot keeping up the motivation!
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||Jonah Siedler|30 minutes| 
+||Samuel Knaus|30 minutes| 
+||Marius Diamant|| 
+||Jawad Akhtar|| 
