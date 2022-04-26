@@ -6,6 +6,5 @@
 * [DL4. RESTful API documentation](RESTful-API-documentation-and-hypermedia)
 * [DL5. RESTful API client](RESTful-client-design-and-implementation)
 * [FINAL. Reflection and evaluation](analysis-and-reflection)
-* [Project Management and Exercises](project_management_and_exercises)
 * [APPENDIX. Extra Work](extra_work)
 
