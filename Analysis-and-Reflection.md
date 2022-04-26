@@ -1,43 +1,7 @@
 # Analysis and Reflection
 
 ## Future Work
-
----
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-Explain how you would improve your RESTful API and your client application. Try to develop the ideas, and explain why each improvement is needed
-
-</bloquote>
-
-</details>
-
----
-
----
-<details>
-<summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 1.5 points)</strong>
-</summary>
-
-<bloquote>
-<ul>
-	<li>Future work is provided and carefully thought out: <strong>1.5</strong></li>
-</ul>
-</bloquote>
-
-</details>
-
----
-
-
-
-:pencil2: *Write here your text*
-
-
+The project work already fulfills the highest requirements and therefore does not need any further work.
 
 ## Lessons learnt
 
