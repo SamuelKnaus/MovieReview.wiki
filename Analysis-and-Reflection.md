@@ -1,7 +1,12 @@
 # Analysis and Reflection
 
 ## Future Work
-The project work already fulfills the highest requirements and therefore does not need any further work.
+The project already fulfills most of the ideas we could come up with which is why it does not really need any further work. Nevertheless, we have some ideas how it could be improved a bit more:
+* A movie could be associated with an image. The movie detail view right now looks rather boring. An image would pimp it up a lot. This could be implemented by having another file server which stores the images. The corresponding links can then be added as new attribute to the movie database model.
+* Add movie and category management to the client. That way admins could use the movie and category POST, PUT and DELETE API endpoints to actually maintain those elements. One could also implement a voting system to let users wish for new movies.
+* Make the links human readable. Instead if using the id for the movie, category and review links one could use for example the title as key. That way the links would be more understandable for humans than only numbers as id. Of course this requires the keys to be unique in the database.
+* The caching strategy is always a thing that can be improved more and more. In our implementation, all the endpoints have the same caching duration. One would need to figure out appropriate caching times for all endpoints and set them individually.
+* The JWT token could be validated by using asynchronous encryption schemes. Right now, the Identity Provider is the single source of truth, which means that only it can generate and validate tokens. This is achieved by using a synchronous encryption schema with one server secret. However, by using asynchronous schemes like RSA the backend would not need the IP to validate tokens anymore but could simply do it itself by using the public key of the IP. That way the functionality of API requests that require authorization would not rely on a running IP anymore. The availability would therefore be increased.
 
 ## Lessons learnt
 
