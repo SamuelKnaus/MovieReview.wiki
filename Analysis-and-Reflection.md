@@ -119,39 +119,6 @@ As already mentioned we did not struggle much with the project. Especially the f
 
 
 ## Comments about the course
-
----
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-Make sincere comments about the course. How this course could be improved? What should be changed? What should not be changed?
-
-
-</bloquote>
-
-</details>
-
----
-
----
-<details>
-<summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 1.0 points)</strong>
-</summary>
-
-<bloquote>
-<ul>
-	<li>Useful course feedback - what we should change, what we should keep: <strong>1.0</strong></li>
-</ul>
-</bloquote>
-
-</details>
-
----
-
 - The exercise evaluation could be made more understandable. It was difficult sometimes to make an "acceptable" answer even though everything was correct. For instance, sometimes specific file names were required but that was not mentioned in the evaluation criteria. We sometimes tried to split up the code in multiple files which worked locally but totally broke the automatic evaluation. Maybe it would be easier to already give a file with the basic code structure and mark the parts where we have to insert our code. 
 - Maybe you could consider moving the course to Moodle instead of Lovelace. For us it is a bit annoying to check different platforms for different courses instead of just having a single point of truth.
 - The third component is a really good idea! That way we actually learn the principles of how multiple systems work together and do not only implement one big system.
